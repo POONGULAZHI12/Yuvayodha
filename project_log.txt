@@ -1,0 +1,43 @@
+# YUVA YODHA ENERGY TECH HACKATHON 2026
+## WEEK 1 – BASELINE ASSESSMENT
+**Domain:** Emerging Technologies
+
+**1. What is a computer?**
+
+A computer is an electronic device that accepts data, processes it, stores information and produces output.
+
+**2. What is hardware?**
+
+Hardware refers to the physical components of a computer that we can see and touch. Examples include CPU, keyboard, mouse and monitor.
+
+**3. What is software?**
+
+Software is a collection of programs and instructions that tells a computer what to do. Examples include Windows, MS Word and Google Chrome.
+
+**4. What is an operating system?**
+
+An operating system is system software that manages computer hardware and software resources. Examples include Windows, Linux and macOS.
+
+**5. What is digital safety?**
+
+Digital safety means protecting computers, personal information and online accounts from cyber threats. It includes using strong passwords and avoiding suspicious links.
+
+**6. What is a file and a folder?**
+
+A file is a collection of stored information, such as a document, image or video. A folder is used to organise and store files.
+
+**7. What is a command prompt?**
+
+Command Prompt is a command-line interface in Windows that allows users to interact with the computer by typing commands.
+
+**8. What is the difference between RAM and ROM?**
+
+RAM (Random Access Memory) is temporary memory used while programs are running. ROM (Read Only Memory) stores firmware instructions and retains its contents without power.
+
+---
+
+**Learning Objective:**
+
+To understand basic computer concepts, hardware, software, operating systems, digital safety and file management.
+
+**Assessment Status:** Week 1 baseline questions prepared.
